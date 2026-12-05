@@ -44,6 +44,7 @@ _MOCK_MODULE_NAMES = [
     "opentelemetry.instrumentation",
     "opentelemetry.instrumentation.fastapi",
     "opentelemetry.instrumentation.logging",
+    "opentelemetry.instrumentation.logging.handler",
     "opentelemetry.trace",
     "opentelemetry.semconv",
     "opentelemetry.semconv.gen_ai",
