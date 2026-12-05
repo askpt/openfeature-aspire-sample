@@ -1,35 +1,40 @@
 {
-  "version": 1,
   "skills": {
     "aspire": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
+      "commit": "43a11657b19afaa96568f4736a14f80583b8f583",
+      "computedHash": "02682b220cdadfa068597753359e47c5249ba2b800647613c7a660babc8e7765",
       "skillPath": "skills/aspire/SKILL.md",
-      "computedHash": "aa502e4ff4c9cb28baa2c9ebd14b48fe7ed572fd291a9e24cda5226654413903"
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     },
     "dotnet-best-practices": {
-      "source": "github/awesome-copilot",
-      "sourceType": "github",
+      "commit": "43a11657b19afaa96568f4736a14f80583b8f583",
+      "computedHash": "2e386d6bb04d6e0c706faa8755059d961c57d9319dab2ce19c41d28198cc7be9",
       "skillPath": "skills/dotnet-best-practices/SKILL.md",
-      "computedHash": "9ef94db7f06c167d544369817e5a4415eeb7886dcff0d47026837a1aada260e3"
+      "source": "github/awesome-copilot",
+      "sourceType": "github"
     },
     "golang-pro": {
+      "commit": "e03fbee5ab93d4172dedad0019211b9ca9af5ed2",
+      "computedHash": "ca252bf82fc133da30fb76264c52f04ea598456bf578991cbc859091ea13e668",
+      "skillPath": "plugin/skills/golang-pro/SKILL.md",
       "source": "jeffallan/claude-skills",
-      "sourceType": "github",
-      "skillPath": "skills/golang-pro/SKILL.md",
-      "computedHash": "91341cb133f6d006b495ace43852dae89b75a5c277aeb91cd62a4517273701bc"
+      "sourceType": "github"
     },
     "python-sdk": {
-      "source": "inference-sh-9/skills",
-      "sourceType": "github",
+      "commit": "7d428d0d24983303e0e5e8be5101278511701aee",
+      "computedHash": "957b1fd77fc4a2cdee0600b2f274c020eceafa9bfc59488c3dae7f24c60f2619",
       "skillPath": "sdk/python-sdk/SKILL.md",
-      "computedHash": "f4068c27d05308a6e782dbb5c2c72e72125acc63b9e630d30c9580cb61b6544b"
+      "source": "inference-sh-9/skills",
+      "sourceType": "github"
     },
     "vercel-react-best-practices": {
-      "source": "vercel-labs/agent-skills",
-      "sourceType": "github",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
       "skillPath": "skills/react-best-practices/SKILL.md",
-      "computedHash": "3219a1944e404ffc14d1d9d6aef6dd2e3855b81387ee0a044ccbfe14d34c2357"
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }

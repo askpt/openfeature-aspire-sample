@@ -30,7 +30,7 @@ var cache = builder.AddAzureManagedRedis("cache").RunAsContainer();
 var postgres = builder.AddAzurePostgresFlexibleServer("postgres").RunAsContainer();
 var database = postgres.AddDatabase("garage-db");
 
-var apiService = builder.AddProject<Projects.Garage_ApiService>("apiservice")
+var apiService = builder.AddDotnetProject("apiservice", "../Garage.ApiService/Garage.ApiService.csproj")
     .WithReference(database)
     .WaitFor(database)
     .WithReference(cache)
