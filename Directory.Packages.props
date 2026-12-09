@@ -28,7 +28,7 @@
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.Flagd" Version="17.0.0" />
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.OpenTelemetryCollector" Version="17.0.0" />
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.k6" Version="17.0.0" />
-    <PackageVersion Include="Scalar.Aspire" Version="1.4.3" />
+    <PackageVersion Include="Scalar.Aspire" Version="1.5.0" />
   </ItemGroup>
   <ItemGroup Label="Microsoft Packages">
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.0" />
