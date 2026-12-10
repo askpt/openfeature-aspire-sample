@@ -3,7 +3,7 @@ module garageflags
 go 1.27.3
 
 require (
-	github.com/open-feature/go-sdk v1.20.0
+	github.com/open-feature/go-sdk v1.20.1
 	github.com/open-feature/go-sdk-contrib/providers/ofrep v0.1.7
 	go.opentelemetry.io/contrib/bridges/otelslog v0.21.1
 	go.opentelemetry.io/contrib/exporters/autoexport v0.73.0
