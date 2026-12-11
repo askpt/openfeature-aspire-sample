@@ -17,7 +17,7 @@ dependencies = [
 	"opentelemetry-sdk==1.46.1",
 	"opentelemetry-semantic-conventions==0.67b1",
 	"pyyaml==6.0.4",
-	"uvicorn==0.55.0",
+	"uvicorn==0.56.0",
 ]
 
 [dependency-groups]
