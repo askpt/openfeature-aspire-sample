@@ -8,21 +8,21 @@
     <CentralPackageVersionOverrideEnabled>false</CentralPackageVersionOverrideEnabled>
   </PropertyGroup>
   <ItemGroup Label="Aspire Packages">
-    <PackageVersion Include="Aspire.Azure.Npgsql.EntityFrameworkCore.PostgreSQL" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Azure.AppContainers" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Azure.PostgreSQL" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Azure.Redis" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Azure.Storage" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Azure.Npgsql.EntityFrameworkCore.PostgreSQL" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.AppHost" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Azure.AppContainers" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Azure.PostgreSQL" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Azure.Redis" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Azure.Storage" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Browsers" Version="17.0.1-preview.1.26602.2" />
-    <PackageVersion Include="Aspire.Hosting.DevTunnels" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.DevTunnels" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.EntityFrameworkCore" Version="17.0.1-preview.1.26602.2" />
     <PackageVersion Include="Aspire.Hosting.Foundry" Version="17.0.1-preview.1.26602.2" />
-    <PackageVersion Include="Aspire.Hosting.Go" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.1" />
-    <PackageVersion Include="Aspire.Hosting.Python" Version="17.0.1" />
-    <PackageVersion Include="Aspire.StackExchange.Redis.DistributedCaching" Version="17.0.1" />
+    <PackageVersion Include="Aspire.Hosting.Go" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.2" />
+    <PackageVersion Include="Aspire.Hosting.Python" Version="17.0.2" />
+    <PackageVersion Include="Aspire.StackExchange.Redis.DistributedCaching" Version="17.0.2" />
   </ItemGroup>
   <ItemGroup Label="Community Packages">
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.Flagd" Version="17.0.0" />
