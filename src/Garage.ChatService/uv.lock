@@ -297,7 +297,7 @@ requires-dist = [
     { name = "azure-identity", specifier = "==1.27.1" },
     { name = "fastapi", specifier = "==0.168.1" },
     { name = "grpcio", specifier = "==1.86.1" },
-    { name = "openai", specifier = "==3.69.1" },
+    { name = "openai", specifier = "==3.74.1" },
     { name = "openfeature-provider-ofrep", specifier = "==0.3.0" },
     { name = "openfeature-sdk", specifier = "==0.11.0" },
     { name = "opentelemetry-api", specifier = "==1.46.1" },
@@ -485,7 +485,7 @@ wheels = [
 
 [[package]]
 name = "openai"
-version = "3.69.1"
+version = "3.74.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
@@ -495,9 +495,9 @@ dependencies = [
     { name = "sniffio" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/fb/af/c45ce404495eeafa106e624a36a2b5cc5cbf546c03199120aae7ae342c5a/openai-3.69.1.tar.gz", hash = "sha256:9ce03e0e959ea49749fc39a83320a37d1aac6ea944bdce38f09390eaa4355c2d", size = 2568994, upload-time = "2026-12-14T22:08:47.833Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/a8/82/f4d18754e319b8624270c2203045458900114e8f5c552339c3bb86ed9b88/openai-3.74.1.tar.gz", hash = "sha256:d929e767ec9f855e329778ec1d2b10e6620808d7abe2665a70612ce3c33f63ba", size = 2742555, upload-time = "2026-12-18T21:49:52.577Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1e/fc/5edac2d21a132f036a1147082bd341e9b7ed855f17d1079dc012123f5f14/openai-3.69.1-py3-none-any.whl", hash = "sha256:ce440cf60d8b0725c9cfa0ca086c65eb76faeb98844a6d7a230bf22dfafb728f", size = 2692445, upload-time = "2026-12-14T22:08:45.59Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/a5/1769fc64d784b4678f0d7b385aad5fd2789edcfa3cd4423bdfb2ee64c579/openai-3.74.1-py3-none-any.whl", hash = "sha256:9ec74ea45877387c6eb84c18eeedf2b7ca1327cd164d1a3abe1cb0d36cd28c6a", size = 2793669, upload-time = "2026-12-18T21:49:50.464Z" },
 ]
 
 [[package]]
