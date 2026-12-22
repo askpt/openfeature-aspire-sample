@@ -28,7 +28,7 @@
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.Flagd" Version="17.0.0" />
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.OpenTelemetryCollector" Version="17.0.0" />
     <PackageVersion Include="CommunityToolkit.Aspire.Hosting.k6" Version="17.0.0" />
-    <PackageVersion Include="Scalar.Aspire" Version="1.6.2" />
+    <PackageVersion Include="Scalar.Aspire" Version="1.7.0" />
   </ItemGroup>
   <ItemGroup Label="Microsoft Packages">
     <PackageVersion Include="Microsoft.AspNetCore.OpenApi" Version="11.0.1" />
@@ -46,9 +46,9 @@
   <ItemGroup Label="OpenTelemetry Packages">
     <PackageVersion Include="OpenTelemetry.Exporter.OpenTelemetryProtocol" Version="1.22.0" />
     <PackageVersion Include="OpenTelemetry.Extensions.Hosting" Version="1.22.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.21.0" />
-    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.21.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.AspNetCore" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Http" Version="1.22.0" />
+    <PackageVersion Include="OpenTelemetry.Instrumentation.Runtime" Version="1.22.0" />
   </ItemGroup>
   <ItemGroup Label="Other Packages">
     <PackageVersion Include="Riok.Mapperly" Version="4.3.1" />
