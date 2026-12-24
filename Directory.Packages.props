@@ -14,11 +14,11 @@
     <PackageVersion Include="Aspire.Hosting.Azure.PostgreSQL" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Azure.Redis" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Azure.Storage" Version="17.0.2" />
-    <PackageVersion Include="Aspire.Hosting.Browsers" Version="17.0.1-preview.1.26602.2" />
+    <PackageVersion Include="Aspire.Hosting.Browsers" Version="17.0.2-preview.1.26615.6" />
     <PackageVersion Include="Aspire.Hosting.DevTunnels" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Dotnet" Version="17.0.2" />
-    <PackageVersion Include="Aspire.Hosting.EntityFrameworkCore" Version="17.0.1-preview.1.26602.2" />
-    <PackageVersion Include="Aspire.Hosting.Foundry" Version="17.0.1-preview.1.26602.2" />
+    <PackageVersion Include="Aspire.Hosting.EntityFrameworkCore" Version="17.0.2-preview.1.26615.6" />
+    <PackageVersion Include="Aspire.Hosting.Foundry" Version="17.0.2-preview.1.26615.6" />
     <PackageVersion Include="Aspire.Hosting.Go" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.JavaScript" Version="17.0.2" />
     <PackageVersion Include="Aspire.Hosting.Python" Version="17.0.2" />
