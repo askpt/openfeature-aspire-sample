@@ -10,11 +10,11 @@ This project was bootstrapped with [Vite](https://vitejs.dev/guide/).
 
 In the project directory, you can run:
 
-### `npm install`
+### `pnpm install`
 
 Installs the dependencies required to run the app.
 
-### `npm start`
+### `pnpm start`
 
 Runs the app in the development mode.\
 Open [http://localhost:5173/](http://localhost:5173/) to view it in your browser.
@@ -22,7 +22,7 @@ Open [http://localhost:5173/](http://localhost:5173/) to view it in your browser
 The page will reload when you make changes.\
 You may also see any lint errors in the console.
 
-### `npm run build`
+### `pnpm run build`
 
 Builds the app for production to the `dist` folder.\
 It correctly bundles React in [production mode](https://vitejs.dev/guide/build.html) and optimizes the build for the best performance.

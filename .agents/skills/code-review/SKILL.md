@@ -69,7 +69,7 @@ Only for touched buckets, on a checkout of the PR head. `gh pr checkout <n>` onl
 | dotnet | `dotnet restore` · `dotnet format --verify-no-changes --no-restore` · `dotnet build --configuration Release --no-restore` |
 | go | in `src/Garage.FeatureFlags`: `gofmt -l .` (any output is a failure) · `go test ./...` |
 | python | in `src/Garage.ChatService`: `uv sync --frozen --group dev` · `uv run pytest` · `uvx black --check .` (documented standard CI does not run) |
-| web | in `src/Garage.Web`: `npm ci` · `npm run lint` · `npm run build` |
+| web | in `src/Garage.Web`: `pnpm install --frozen-lockfile` · `pnpm run lint` · `pnpm run build` |
 
 Record each command as **pass**, **fail** (quote the first error), or **not run** (tool missing, dirty tree, network). A check that did not run is reported as not run, never as pass.
 
