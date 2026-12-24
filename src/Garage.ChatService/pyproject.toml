@@ -5,7 +5,7 @@ description = "Le Mans chatbot service"
 requires-python = ">=3.14"
 dependencies = [
 	"azure-identity==1.27.1",
-	"fastapi==0.168.1",
+	"fastapi==0.168.3",
 	"grpcio==1.86.1",
 	"openai==3.74.1",
 	"openfeature-provider-ofrep==0.3.0",
@@ -17,7 +17,7 @@ dependencies = [
 	"opentelemetry-sdk==1.46.1",
 	"opentelemetry-semantic-conventions==0.67b1",
 	"pyyaml==6.0.5",
-	"uvicorn==0.57.0",
+	"uvicorn==0.58.0",
 ]
 
 [dependency-groups]
