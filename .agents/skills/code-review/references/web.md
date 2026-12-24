@@ -1,6 +1,6 @@
 # Web bucket (`src/Garage.Web`)
 
-React 19 + TypeScript strict + Vite. `npm run build` is `tsc -b && vite build`, so type errors fail CI; `npm run lint` is ESLint. The browser reaches backends only through relative paths that two proxies must both know: `vite.config.ts` `server.proxy` in dev (`/api/chat` → chatservice, `/api` → apiservice, `/ofrep` → flagd) and `default.conf.template` (nginx) in the container (`/api/chat`, `/api/`, `/flags/`, `/ofrep/`). There are no tests today.
+React 19 + TypeScript strict + Vite. `pnpm run build` is `tsc -b && vite build`, so type errors fail CI; `pnpm run lint` is ESLint. The browser reaches backends only through relative paths that two proxies must both know: `vite.config.ts` `server.proxy` in dev (`/api/chat` → chatservice, `/api` → apiservice, `/ofrep` → flagd) and `default.conf.template` (nginx) in the container (`/api/chat`, `/api/`, `/flags/`, `/ofrep/`). There are no tests today.
 
 | Check | Severity |
 |---|---|
