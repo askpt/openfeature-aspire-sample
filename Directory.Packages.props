@@ -52,5 +52,7 @@
   </ItemGroup>
   <ItemGroup Label="Other Packages">
     <PackageVersion Include="Riok.Mapperly" Version="4.3.1" />
+    <!-- Transitive pin for GHSA-r5w3-c3gf-w53h, remove when Aspire references 18.1.2 or later -->
+    <PackageVersion Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 </Project>
