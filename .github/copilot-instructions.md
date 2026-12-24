@@ -73,19 +73,19 @@ dotnet format --verify-no-changes
 cd src/Garage.Web
 
 # Install dependencies
-npm install
+pnpm install
 
 # Development server
-npm run dev
+pnpm run dev
 
 # Build for production
-npm run build
+pnpm run build
 
 # Lint code
-npm run lint
+pnpm run lint
 
 # Preview production build
-npm run preview
+pnpm run preview
 ```
 
 ### Go Feature Flags API
@@ -257,7 +257,7 @@ Currently, there are no test projects in the solution. When adding tests:
      reports a conclusion, so nothing hangs.
    - Jobs: `changes` → `build-dotnet` (restore, `dotnet format --verify-no-changes`, Release
      build), `build-go` (`gofmt` check, `go test ./...`), `build-python` (`uv sync`, `pytest`),
-     `build-web` (`npm ci`, lint, build) → `ci-gate`.
+     `build-web` (`pnpm install --frozen-lockfile`, lint, build) → `ci-gate`.
    - `ci-gate` (`CI Gate`) is the **gating job**. It runs on `ubuntu-slim` with
      `if: always()`, and fails if any job it needs did not succeed. The four
      language builds are listed in its `ALLOWED_SKIPS`, so a skip-by-design passes; `changes`
@@ -284,9 +284,9 @@ Currently, there are no test projects in the solution. When adding tests:
 ## Dependencies and Security
 
 - Use Dependabot for dependency updates (configured in `.github/dependabot.yml`)
-- Dependabot monitors: NuGet, npm, uv, Go modules, GitHub Actions, Docker
+- Dependabot monitors: NuGet, pnpm, uv, Go modules, GitHub Actions, Docker
 - Keep .NET SDK at version 10.0.100 or later (see `global.json`)
-- Review and update NuGet, npm, and uv-managed Python packages regularly
+- Review and update NuGet, pnpm, and uv-managed Python packages regularly
 - Follow security best practices for feature flag configuration
 - Install Foundry Local so the chat model can run on-device during development
 
