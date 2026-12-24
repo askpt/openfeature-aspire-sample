@@ -8,12 +8,12 @@ Dependency bumps are most of this repo's PRs. The question is only "does the app
 |---|---|---|
 | nuget | `Directory.Packages.props` (CPM; a `.csproj` must never gain a `Version=`) | dotnet |
 | github-actions | `.github/workflows/*.yml` (SHA + version comment, no lockfile) | ci |
-| npm | `src/Garage.Web/package.json` → `package-lock.json` | web |
+| npm (pnpm) | `src/Garage.Web/package.json` → `pnpm-lock.yaml` | web |
 | docker | `src/Garage.Web/Dockerfile`, `src/Garage.FeatureFlags/flags-api.Dockerfile` | web / go |
 | gomod | `src/Garage.FeatureFlags/go.mod` → `go.sum` | go |
 | uv | `src/Garage.ChatService/pyproject.toml` → `uv.lock` | python |
 
-Manifest changed without its lockfile → **Blocker**: CI's `npm ci`, `uv sync --frozen`, or `go test` fails on it.
+Manifest changed without its lockfile → **Blocker**: CI's `pnpm install --frozen-lockfile`, `uv sync --frozen`, or `go test` fails on it.
 
 ## 2. Ecosystem-specific checks
 

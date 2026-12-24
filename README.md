@@ -101,6 +101,7 @@ variant move — the quality/cost trade-off you would use to tune prompts with f
 - Python 3.14 or later
 - Go 1.27.3 or later (for Feature Flags API)
 - Node.js 22 or later (for React frontend)
+- [pnpm](https://pnpm.io/installation) 12 or later (for React frontend)
 - Visual Studio, Visual Studio Code with C# extension or JetBrains Rider
 - Git for version control
 - Docker Desktop (for containerized dependencies)

@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "pnpm@12.30.1",
   "scripts": {
     "dev": "vite",
     "start": "vite",
@@ -45,8 +46,5 @@
     "typescript": "6.0.3",
     "typescript-eslint": "8.76.0",
     "vite": "8.4.1"
-  },
-  "allowScripts": {
-    "fsevents@2.3.3": true
   }
 }

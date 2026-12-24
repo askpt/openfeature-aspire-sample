@@ -42,7 +42,8 @@ var apiService = builder.AddDotnetProject("apiservice", "../Garage.ApiService/Ga
 
 var migrations = apiService.AddEFMigrations("api-migrations", "Garage.ApiModel.Data.GarageDbContext");
 
-var webFrontend = builder.AddJavaScriptApp("web", "../Garage.Web/");
+var webFrontend = builder.AddJavaScriptApp("web", "../Garage.Web/")
+    .WithPnpm();
 
 // Add Python chat service using Uvicorn (FastAPI/ASGI)
 var chatService = builder.AddUvicornApp("chatservice", "../Garage.ChatService/", "main:app")
