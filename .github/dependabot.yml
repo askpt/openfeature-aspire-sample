@@ -72,6 +72,10 @@ updates:
           - "typescript"
           - "@types/node"
           - "globals"
+    ignore:
+      # typescript-eslint requires typescript <6.1.0; remove once it supports TS 7
+      - dependency-name: "typescript"
+        versions: [">=6.1.0"]
 
   - package-ecosystem: "docker"
     directory: "src/Garage.Web/"
