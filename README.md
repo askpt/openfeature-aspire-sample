@@ -251,6 +251,18 @@ GET /health
 Response: { "status": "healthy" }
 ```
 
+## Agent Skills
+
+The skills used by coding agents are managed with [apm](https://github.com/microsoft/apm). They are declared in `apm.yml` and pinned in `apm.lock.yaml`. The installed files in `.agents/skills` (GitHub Copilot and others) and `.claude/skills` (Claude Code) are not committed, so [install apm](https://microsoft.github.io/apm/getting-started/installation/) and run this in every new clone or worktree:
+
+```bash
+apm install --frozen
+```
+
+To move to newer upstream versions, run `apm outdated` and `apm update`, then commit `apm.lock.yaml`.
+
+The exception is `.agents/skills/code-review`, which is specific to this repository and committed directly.
+
 ## Additional Resources
 
 - [OpenFeature Documentation](https://docs.openfeature.dev/)

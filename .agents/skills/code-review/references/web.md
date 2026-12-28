@@ -11,4 +11,4 @@ React 19 + TypeScript strict + Vite. `pnpm run build` is `tsc -b && vite build`,
 | Rendering user- or model-provided text uses React text nodes, not `dangerouslySetInnerHTML`; chat responses are strings, not HTML. | Blocker |
 | A new `@opentelemetry/*` import is on the same version line as its neighbours (`2.x` stable, `0.x` experimental) and is instantiated in `main.tsx` once. | Should |
 | Component logic that branches on state or flags has no test; suggest Vitest, report as Should since no runner exists yet. | Should |
-| Deep render-performance review (memoisation, effects, data fetching): `.agents/skills/vercel-react-best-practices` when the diff is UI-heavy. | — |
+| Deep render-performance review (memoisation, effects, data fetching): `.agents/skills/react-best-practices` when the diff is UI-heavy. | — |
