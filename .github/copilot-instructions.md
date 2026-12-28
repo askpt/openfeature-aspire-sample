@@ -164,6 +164,18 @@ uvx mypy .
 - **Feature Flags**: OpenFeature Python SDK with OFREP provider
 - **Prompts**: GitHub Repository Prompts format (`.prompt.yml` files)
 
+## Code Review Standards
+
+These apply to every pull request. Rules for specific languages and files are in `.github/instructions/*.instructions.md`.
+
+- **Correctness**: Look for logic errors, unhandled nulls, swallowed errors, missing `await`, and off-by-one limits.
+- **Security**: Check for secrets in code, config, logs or prompts, and for unvalidated input. User input must never reach a system prompt.
+- **Tests**: Go and Python behavior changes need tests that cover the new branch. .NET and the frontend have no test projects yet, so a missing test there is a suggestion, not a blocker.
+- **Documentation**: A new flag, prompt, command, service or environment variable must be added to this file, and to `README.md` where it already covers that area.
+- **Structure**: Shared DTOs belong in `Garage.Shared`, and cross-service .NET wiring in `Garage.ServiceDefaults`.
+- **Titles**: Use conventional commits for pull request titles (`feat:`, `fix:`, `build(deps):`).
+- **Focus**: Report real problems with a concrete fix. Do not repeat formatting or lint findings that CI already reports.
+
 ## Important Patterns and Practices
 
 ### Feature Flags
