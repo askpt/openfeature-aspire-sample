@@ -354,3 +354,8 @@ src/Garage.ChatService/prompts.egg-info/
 
 # Playwright test artifacts
 .playwright-mcp
+
+# APM dependencies: run `apm install --frozen` to restore the skills
+apm_modules/
+.claude/skills/
+.agents/skills/

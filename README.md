@@ -251,6 +251,16 @@ GET /health
 Response: { "status": "healthy" }
 ```
 
+## Agent Skills
+
+The skills used by coding agents are managed with [apm](https://github.com/microsoft/apm) and are not committed. [Install apm](https://microsoft.github.io/apm/getting-started/installation/), then run this in every new clone or worktree:
+
+```bash
+apm install --frozen
+```
+
+See [`.github/copilot-instructions.md`](.github/copilot-instructions.md#managing-agent-skills) for how to add, change and update skills.
+
 ## Additional Resources
 
 - [OpenFeature Documentation](https://docs.openfeature.dev/)

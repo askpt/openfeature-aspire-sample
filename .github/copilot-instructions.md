@@ -164,6 +164,18 @@ uvx mypy .
 - **Feature Flags**: OpenFeature Python SDK with OFREP provider
 - **Prompts**: GitHub Repository Prompts format (`.prompt.yml` files)
 
+## Code Review Standards
+
+These apply to every pull request. Rules for specific languages and files are in `.github/instructions/*.instructions.md`.
+
+- **Correctness**: Look for logic errors, unhandled nulls, swallowed errors, missing `await`, and off-by-one limits.
+- **Security**: Check for secrets in code, config, logs or prompts, and for unvalidated input. User input must never reach a system prompt.
+- **Tests**: Go and Python behavior changes need tests that cover the new branch. .NET and the frontend have no test projects yet, so a missing test there is a suggestion, not a blocker.
+- **Documentation**: A new flag, prompt, command, service or environment variable must be added to this file, and to `README.md` where it already covers that area.
+- **Structure**: Shared DTOs belong in `Garage.Shared`, and cross-service .NET wiring in `Garage.ServiceDefaults`.
+- **Titles**: Use conventional commits for pull request titles (`feat:`, `fix:`, `build(deps):`).
+- **Focus**: Report real problems with a concrete fix. Do not repeat formatting or lint findings that CI already reports.
+
 ## Important Patterns and Practices
 
 ### Feature Flags
@@ -279,6 +291,7 @@ Currently, there are no test projects in the solution. When adding tests:
 
 2. **Copilot Setup Steps** (`.github/workflows/copilot-setup-steps.yml`)
    - Provisions the .NET, Go, Node.js and Python toolchains for the Copilot coding agent.
+   - Installs apm and restores the agent skills with `apm install --frozen`.
    - Environment setup rather than a CI check, so it is intentionally outside the gate.
 
 ## Dependencies and Security
@@ -328,6 +341,22 @@ Currently, there are no test projects in the solution. When adding tests:
 2. Create migration: `dotnet ef migrations add MigrationName`
 3. Update database seeder if needed
 4. Test migration rollback
+
+### Managing Agent Skills
+
+Skills are managed with [apm](https://github.com/microsoft/apm): declared in `apm.yml` and pinned in `apm.lock.yaml`. The installed copies in `.agents/skills` (GitHub Copilot and others) and `.claude/skills` (Claude Code) are gitignored. Never edit them; run `apm install --frozen` to restore them.
+
+To add a skill written for this repository:
+
+1. Create `.apm/skills/<skill-name>/SKILL.md`, with `name` (same as the folder) and `description` in the front matter. Agents use the description to decide when to load the skill, so say when it applies. Longer material can go in a `references/` folder next to it.
+2. Run `apm install` (without `--frozen`, which only restores what is already locked).
+3. Commit `.apm` and `apm.lock.yaml`.
+
+To change one, edit it in `.apm/skills` and repeat steps 2 and 3.
+
+To add a skill from another repository, run `apm install <owner>/<repo> --skill <skill-name>` and commit `apm.yml` and `apm.lock.yaml`.
+
+To move to newer upstream versions, run `apm outdated` and `apm update`, then commit `apm.lock.yaml`.
 
 ## Notes for Copilot
 

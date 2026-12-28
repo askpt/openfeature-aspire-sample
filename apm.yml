@@ -1,0 +1,28 @@
+name: openfeature-aspire-sample
+version: 1.0.0
+description: Agent skills for the OpenFeature Aspire sample
+
+# copilot -> .agents/skills, claude -> .claude/skills
+targets:
+  - claude
+  - copilot
+
+# Deploy the skills authored in .apm/skills
+includes: auto
+
+dependencies:
+  apm:
+    # Plugins. `skills:` deploys plain skill files instead of a native plugin,
+    # which would not load in git worktrees or non-interactive runs.
+    - git: microsoft/aspire-skills # aspire@aspire-skills
+      skills: ["*"]
+    - git: richlander/dotnet-skills # dotnet-skills@richlander-dotnet-skills
+      skills: [dotnet-inspect]
+
+    # Single skills with no plugin that apm can install on its own.
+    - git: microsoft/playwright-cli
+      skills: [playwright-cli]
+    - github/awesome-copilot/skills/dotnet-best-practices
+    - inference-sh/skills/sdk/python-sdk
+    - jeffallan/claude-skills/plugin/skills/golang-pro
+    - vercel-labs/agent-skills/skills/react-best-practices
