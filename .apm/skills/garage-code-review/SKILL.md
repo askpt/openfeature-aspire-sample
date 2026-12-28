@@ -1,5 +1,5 @@
 ---
-name: code-review
+name: garage-code-review
 description: "Review a pull request or branch of this repo before merge: pins the diff (PR number via gh, else branch vs merge-base with main), routes Dependabot bumps to a dedicated checklist, runs the same per-language checks CI runs, and reports severity-ranked findings with a merge verdict. USE FOR: \"review this PR\", \"review #123\", \"review my branch\", \"is this safe to merge\", \"check this Dependabot PR\", pre-merge review of .NET, Go, Python, React, flagd.json, or GitHub Actions changes in this repo. DO NOT USE FOR: implementing or fixing the findings (edit directly, or address-pr-comments), opening the PR (create-pull-request), deep MSBuild project-file audits (msbuild-code-review), test-suite quality audits (test-anti-patterns, grade-tests), or writing new .NET code to a style guide (dotnet-best-practices)."
 ---
 

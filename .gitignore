@@ -358,6 +358,4 @@ src/Garage.ChatService/prompts.egg-info/
 # APM dependencies: run `apm install --frozen` to restore the skills
 apm_modules/
 .claude/skills/
-.agents/skills/*
-# Authored in this repository, not managed by apm
-!.agents/skills/code-review/
+.agents/skills/
